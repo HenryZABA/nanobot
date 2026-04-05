@@ -6,6 +6,7 @@ import { useChat } from "@/hooks/useChat";
 import { useTheme } from "@/hooks/useTheme";
 import type { Message } from "@/lib/types";
 
+// nanobot AI Chat Assistant
 export default function App() {
   const { theme, toggleTheme } = useTheme();
 
